@@ -6,7 +6,7 @@
 - **不用登入就能看**:登入頁「看看介面 →」離線預覽——真實引擎輸出的示範對話,
   但結構上碰不到翻譯引擎(獨立函式 + 伺服器端 401,兩層,見 `app/README.md`)
 - 管理:`/admin`(僅 `ADMIN_EMAILS`)——等候名單一鍵核准、設額度級別或自訂秒數
-- 引擎:Gemini Live(`gemini-3.1-flash-live-preview` + 語域鎖定口譯 systemInstruction)
+- 引擎:Gemini Live(`gemini-4-live` + 語域鎖定口譯 systemInstruction;2026-12-03 由 `gemini-3.1-flash-live-preview` 換過來,同日實測評審 4.80 → 4.92、開口 p50 0.79 → 0.60 秒。下方「為什麼是這個引擎」表格是 3.1 時代的數字)
 - 語言:中 →(日 / 英 / 韓 / 越 / 泰)→ 中
 - 狀態:**真機端到端跑通**——實測放開按鈕後 **0.4 秒接話**(harness 預測 ~1.0s,真機更快);
   **可安裝 PWA**(免商店,Android 有安裝按鈕、iOS 加入主畫面);前端版號 **v18**(顯示在頂列)
